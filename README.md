@@ -1,0 +1,2 @@
+# Clipagent
+Clipping auto tool
